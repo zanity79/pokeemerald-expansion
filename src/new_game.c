@@ -234,6 +234,9 @@ void NewGameInitData(void)
     ResetItemFlags();
     ResetDexNav();
     ClearFollowerNPCData();
+    FlagSet(OW_FLAG_POKE_RIDER);
+    FlagSet(P_FLAG_EGG_MOVES);
+    FlagSet(P_FLAG_TUTOR_MOVES);
 }
 
 static void ResetMiniGamesRecords(void)
